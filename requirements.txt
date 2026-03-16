@@ -1,0 +1,22 @@
+# Opportunity Radar Requirements
+
+# Data collection
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+feedparser>=6.0.10
+lxml>=4.9.0  # Faster HTML parsing
+
+# AI classification
+openai>=1.0.0
+
+# Environment variables (for secure API key storage)
+python-dotenv>=1.0.0
+
+# Database
+# SQLite is built-in, no extra package needed
+
+# Optional for advanced features
+# pandas>=2.0.0
+
+# Development
+# pytest>=7.0.0

@@ -1,0 +1,38 @@
+# Environment variables (contains secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Database (contains live data, not source)
+*.db
+*.db.bak
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+
+# Reports
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
